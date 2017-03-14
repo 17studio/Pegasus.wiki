@@ -39,5 +39,7 @@ Welcome to the Pegasus wiki!
 
 Web是最复杂的模块，包含了多个组件，采用Poll框架单线程管理
 * WebCore，管理客户链接，实现多组件的交互
-* WebServer，负责完成和客户端交互
+* WebServer，负责完成和客户端交互，需要在脚本语言中注入扩展的API
+  * REQ as SVR，读取行情数据
+  * PUB as SVR，发布行情请求
 * WebMessage，订阅行情信息，并更新
