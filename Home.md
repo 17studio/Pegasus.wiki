@@ -6,8 +6,8 @@ Welcome to the Pegasus wiki!
 
 ### 技术要点
 
-* 软件实现，实时性操作系统提供低延时响应
-* 基于高性能INPROC/IPC的松耦合架构
+* 基于软件实现，提供软实时性低延时响应
+* 基于高性能INPROC/TCP的松耦合架构
   - https://github.com/zhiyuan2007/IPC-performance-compare
   - http://stackoverflow.com/questions/2635272/fastest-low-latency-method-for-inter-process-communication-between-java-and-c
   - https://github.com/rigtorp/ipc-bench
@@ -18,22 +18,22 @@ Welcome to the Pegasus wiki!
 
 ### 模块设计
 
-* GateWay: 
-  * (PUB)更新行情信息并广播
+* GateWay In/Out: 
+  * (PUB)接受行情更新信息并广播
   * (SUB)接收交易请求，含信息查询，并处理
 * DataCube:
   * (SUB)接收行情信息并记录
   * (REP)接收历史行情请求信息并返回
-* WEB:
-  * (SUB)接收行情信息并显示
-  * (PUB)发送交易请求
-  * (REQ)请求历史行情数据
 * Trade:
   * (SUB)接收行情信息并处理
   * (PUB)发送交易请求
 * RiskManagement:
   * (SUB)接收交易请求，并监督是否合规
   * (PUB)发送交易请求，如撤单
+* WEB:
+  * (SUB)接收行情信息并显示
+  * (PUB)发送交易请求
+  * (REQ)请求历史行情数据
 
 ### Web
 
