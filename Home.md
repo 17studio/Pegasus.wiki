@@ -14,7 +14,7 @@ Welcome to the Pegasus wiki!
   - https://www.zhihu.com/question/25303706
   - http://nanomsg.org/documentation-zeromq.html
 * 业务逻辑采用Pony开发，保证安全性
-* 基于Electron + Vue + Websocket的前端方案，提供跨平台的客户端操作体验
+* 基于Web + Websocket的前端方案，提供跨平台的客户端操作体验
 
 ### 模块设计
 
