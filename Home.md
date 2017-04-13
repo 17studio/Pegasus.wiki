@@ -37,4 +37,4 @@ Welcome to the Pegasus wiki!
 
 ### Web
 
-Web是最复杂的模块，包含了多个组件，采用Poll框架单线程管理，将会另起项目完成实现
+Web是最复杂的模块，包含了多个组件，将会另起项目完成实现
