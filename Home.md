@@ -2,7 +2,7 @@ Welcome to the Pegasus wiki!
 
 ### 项目起源
 
-本项目受 [vnpy](https://github.com/vnpy/vnpy) 和 [ponylang](https://github.com/ponylang/ponyc) 启发。目标是开发一个低延时、安全、扩展性好、易用性强的交易平台。我希望通过该项目，锻炼和体现对量化技术平台的理解。
+本项目受 [vnpy](https://github.com/vnpy/vnpy)启发。目标是开发一个低延时、安全、扩展性好、易用性强的交易平台。我希望通过该项目，锻炼和体现对量化技术平台的理解。
 
 ### 技术要点
 
