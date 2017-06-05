@@ -9,6 +9,9 @@
 
 相比GoLang、Crystal、Nim等现代语言，PonyLang无疑显得复杂度更高。在编程层面提出的语义检查，直接带来了实现的心智负担。但如果拿Rust/C++这样的系统级语言对比，则PonyLang的复杂度是相对较小。所以，PonyLang Capability带来的复杂度在可接受的范围。
 
+关于PonyLang引入capability的讨论，为什么不采用immutable&shared lock data方案？解释了capability能够带来更好的性能。
+https://irclog.whitequark.org/ponylang/2017-06-02
+
 ### 实际使用中PonyLang存在哪些不便？
 
 - 类型系统很复杂，相比Rust只用mut, immu这样来区分变量的可变性，组合复杂度差别是很大的
