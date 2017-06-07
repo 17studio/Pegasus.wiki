@@ -5,19 +5,19 @@
 
 伴随着计算机技术的进一步发展，应用毫无疑问将越来越走向智能化。智能化意味着复杂度的持续提升，智能化必然对计算速度和语义严谨性提出进一步的要求。PonyLang正是基于这样的背景产生的编程语言，安全、高效、多核心等特征，与安全计算产生了良好的结合。
 
-### PonyLang会不会入门的门槛过高？
-
-相比GoLang、Crystal、Nim等现代语言，PonyLang无疑显得复杂度更高。在编程层面提出的语义检查，直接带来了实现的心智负担。但如果拿Rust/C++这样的系统级语言对比，则PonyLang的复杂度是相对较小。所以，PonyLang Capability带来的复杂度在可接受的范围。
-
-关于PonyLang引入capability的讨论，为什么不采用immutable&shared lock data方案？解释了capability能够带来更好的性能。
-https://irclog.whitequark.org/ponylang/2017-06-02
-
 ### 实际使用中PonyLang存在哪些不便？
 
 - 类型系统很复杂，相比Rust只用mut, immu这样来区分变量的可变性，组合复杂度差别是很大的
 - 使用FFI不容易，为了保证传过去参数的正确性，往往需要深入C的源代码了解类型定义（其他语言的FFI同样存在）
 - 缺少C++调用的接口，增加使用C++类库的成本（手动PORT？）
 - 受限于目前PonyLang的成熟度，会存在一些不可预计的问题（如FFI传值出错？需要.c包一层？参考hdf5调用实例）
+
+### PonyLang会不会入门的门槛过高？
+
+相比GoLang、Crystal、Nim等现代语言，PonyLang无疑显得复杂度更高。在编程层面提出的语义检查，直接带来了实现的心智负担。但如果拿Rust/C++这样的系统级语言对比，则PonyLang的复杂度是相对较小。所以，PonyLang Capability带来的复杂度在可接受的范围。
+
+关于PonyLang引入capability的讨论，为什么不采用immutable&shared lock data方案？解释了capability能够带来更好的性能。
+https://irclog.whitequark.org/ponylang/2017-06-02
 
 ### 为什么不选择Rust？
 
