@@ -20,6 +20,10 @@
 关于PonyLang引入capability的讨论，为什么不采用immutable&shared lock data方案？解释了capability能够带来更好的性能。
 https://irclog.whitequark.org/ponylang/2017-06-02
 
+### 为什么不选择C++？
+
+高性能库用C++发挥底层的硬件性能，是好的选择，在应用层面，C++本身自带的负担，对大量的应用代码来说，是需要付出的成本。
+
 ### 为什么不选择Rust？
 
 Rust无疑也是一个好的选择，但是，比较PonyLang，Rust缺少的GC、ACTOR、调度优化等特性，对应用开发提出了更高的要求。
