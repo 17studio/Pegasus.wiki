@@ -16,7 +16,7 @@
 - 太少可以参考的代码和文档，为了弄清楚一个问题往往需要翻看很多资料
 - 编程概念和C++等传统系统语言有较大差别，需要使用NON-BLOCKING & MASSIVE ACTORS概念编写代码
 - 缺乏优秀的IDE和调试工具
-- capability的传递subtyping不够直观，如ref和val不可以转换
+- capability的传递subtyping不够直观，如ref和val不可以转换，如每一次传递都需要检查类型
 
 ### PonyLang会不会入门的门槛过高？
 
