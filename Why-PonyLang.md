@@ -16,7 +16,7 @@
 - 太少可以参考的代码和文档，为了弄清楚一个问题往往需要翻看很多代码
 - 编程概念和C++等传统系统语言有较大差别，需要使用NON-BLOCKING & MASSIVE ACTORS概念编写代码
 - 缺乏优秀的IDE和调试工具
-- capability的限定与其他语言不一，如：C++ const params限制了自身对参数的使用是常量，但不限制参数本身是否可变，但pony是反过来的，当限定了参数是val时，需要传过来的参数是subcap？
+- capability的限定与其他语言不一，如：C++ const params限制了function自身对参数的使用是常量，但不限制参数本身是否可变，但pony是反过来的，当限定了参数是val时，需要传过来的参数是subcap？
 
 ### PonyLang会不会入门的门槛过高？
 
