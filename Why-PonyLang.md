@@ -23,22 +23,22 @@
 
 ### PonyLang会不会入门的门槛过高？
 
-相比Swift、GoLang、Crystal、Nim等现代语言，PonyLang无疑显得复杂度更高。在编程层面提出的语义约束，直接带来了实现的心智负担。但是，从个人的角度，除了现代静态语言的特征以外，还希望有的是：coroutine、generics、safety这些语言属性，以便更好提升应用开发效率和挖掘系统性能，PonyLang是满足这些要求的有限语言之一。如果拿Rust/C++这样的系统级语言对比，则PonyLang的复杂度是相对较小。所以，PonyLang Capability带来的复杂度在可接受的范围。
+相比Swift、GoLang、Crystal、Nim等偏向应用开发的现代语言，PonyLang无疑显得复杂度更高。在编程层面提出的语义约束，直接带来了实现的心智负担。但是，从个人的角度，除了现代静态语言的特征以外，还希望有的是：safety、coroutine、generics这些语言属性，以便更好提升应用开发效率和挖掘系统性能，PonyLang是满足这些要求的有限语言之一。如果拿Rust/C++这样的系统级语言对比，则PonyLang的复杂度是相对较小。所以，PonyLang Capability带来的复杂度在可接受的范围。
 
 关于PonyLang引入capability的讨论，为什么不采用immutable&shared lock data方案？解释了capability能够带来更好的性能。
 https://irclog.whitequark.org/ponylang/2017-06-02
 
 ### 为什么不选择C++？
 
-高性能库用C++发挥底层的硬件性能，是好的选择，在应用层面，C++本身自带的负担，对大量的应用代码来说，是需要付出的成本。
+高性能库用C++发挥底层的硬件性能，是好的选择，但在应用层面，C++本身自带的历史负担，对大量的应用代码来说，是需要付出的成本。如果没有历史债，新的开发语言必然是更好的选择。
 
 ### 为什么不选择D？
 
-D也是一门优秀的系统开发语言，D的问题在于缺少ACTOR，SAFETY的支持也是有限的，D周边的类库数量和成熟度比PonyLang更好。
+D也是一门优秀的系统开发语言，D周边的类库数量和成熟度比PonyLang更好，D的问题在于缺少ACTOR，SAFETY的支持也是有限的。
 
 ### 为什么不选择Rust？
 
-Rust无疑也是一个好的选择，但是，比较PonyLang，Rust缺少的GC、ACTOR、调度优化等特性，对应用开发提出了更高的要求。
+Rust无疑也是一个好的选择，只需要增加actor的实现库即可满足需求，而且将来也有望引入coroutine，但是，比较PonyLang，Rust缺少的ACTOR、GC、调度优化等特性，对应用开发提出了更高的要求，前期的工作量会多一些。
 
 ### 为什么不选择Julia/Python等脚本语言？
 
