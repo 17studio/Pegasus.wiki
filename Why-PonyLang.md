@@ -34,7 +34,7 @@ https://irclog.whitequark.org/ponylang/2017-06-02
 
 ### 为什么不选择D？
 
-D也是一门优秀的系统开发语言，D的问题在于缺少ACTOR，SAFETY的支持也是有限的，而且D不是一门流行的系统语言，周边的类库数量和成熟度要低一些。
+D也是一门优秀的系统开发语言，D的问题在于缺少ACTOR，SAFETY的支持也是有限的，D周边的类库数量和成熟度比PonyLang更好。
 
 ### 为什么不选择Rust？
 
