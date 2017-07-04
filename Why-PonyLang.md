@@ -17,14 +17,14 @@
 - 缺少C++调用的接口，增加使用C++类库的成本（手动PORT？自动PORT工具？）
 - 受限于目前PonyLang的成熟度，会存在一些不可预计的问题（如FFI传值出错？需要.c包一层？参考hdf5调用实例。LLVM优化导致程序出错？）
 - 太少可以参考的代码和文档，为了弄清楚一个问题往往需要翻看很多资料
-- 编程概念和C++等传统系统语言有较大差别，需要使用NON-BLOCKING & MASSIVE ACTORS概念编写代码，受限于类型系统的局限，很多惯用法需要改变
+- 编程概念和C++等传统系统语言有较大差别，需要使用NON-BLOCKING & MASSIVE ACTORS概念编写代码，受限于类型系统的局限，很多惯用法需要改变，而且会造成代码效率的下降
 - 优秀的IDE和调试工具成熟度不够，缺少周边工具支持，如代码格式化工具
 - 基础库stdlib成熟度不够，部分类设计复杂度较高（如HTTP）
 - 异常机制过于简单，类C错误码返回式的处理，缺少堆栈的支持（为了性能？）
 
 ### PonyLang会不会入门的门槛过高？
 
-相比Swift、GoLang、Crystal、Nim等偏向应用开发的现代语言，PonyLang无疑显得复杂度更高。在编程层面提出的语义约束，直接带来了实现的心智负担。但是，从个人的角度，除了现代静态语言的特征以外，还希望有的是：safety、coroutine、generics这些语言属性，以便更好提升应用开发效率和挖掘系统性能，PonyLang是满足这些要求的有限语言之一。如果拿Rust/C++这样的系统级语言对比，则PonyLang的复杂度是相对较小。所以，PonyLang Capability带来的复杂度在可接受的范围。
+相比Swift、GoLang、Crystal、Nim等偏向应用开发的现代语言，PonyLang无疑显得复杂度更高。在编程层面提出的语义约束，直接带来了实现的心智负担。实际实践中，在没有完全掌握之前，开发效率是比较低的。但是，从个人的角度，除了现代静态语言的特征以外，还希望有的是：safety、coroutine、generics这些语言属性，以便更好提升应用开发效率和挖掘系统性能，PonyLang是满足这些要求的有限语言之一。如果拿Rust/C++这样的系统级语言对比，则PonyLang的复杂度是相对较小。所以，PonyLang Capability带来的复杂度在可接受的范围。
 
 关于PonyLang引入capability的讨论，为什么不采用immutable&shared lock data方案？解释了capability能够带来更好的性能。
 https://irclog.whitequark.org/ponylang/2017-06-02
