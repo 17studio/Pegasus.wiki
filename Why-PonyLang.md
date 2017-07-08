@@ -11,7 +11,7 @@
 
 ### 实际使用中PonyLang存在哪些不便？
 
-- 类型系统很复杂，相比Rust只用mut, let这样来区分变量的可变性，capability组合复杂度差别是很大的（个人觉得过复杂，如果capability是基于范围传递-class capability限制field capability-概念会简单很多，即使牺牲一定的性能）
+- 类型系统很复杂，相比Rust只用mut, let这样来区分变量的可变性，capability组合复杂度差别是很大的（Rust基于类范围，PonyLang基于Field范围，粒度会更精细，代价是复杂度会更高）
 - capability的传递subtyping不够直观和简便，如每一次传递都需要检查类型的一致性
 - 使用FFI不容易，为了保证传过去参数的正确性，往往需要深入C的源代码了解类型定义（其他语言的FFI存在同样问题？）
 - 缺少C++调用的接口，增加使用C++类库的成本（手动PORT？自动PORT工具？）
@@ -24,7 +24,7 @@
 
 ### PonyLang会不会入门的门槛过高？
 
-相比Swift、GoLang、Crystal、Nim等偏向应用开发的现代语言，PonyLang无疑显得复杂度更高。在编程层面提出的语义约束，直接带来了实现的心智负担。实际实践中，在没有完全掌握之前，开发效率是比较低的。但是，从个人的角度，除了现代静态语言的特征以外，还希望有的是：safety、coroutine、generics这些语言属性，以便更好提升应用开发效率和挖掘系统性能，PonyLang是满足这些要求的有限语言之一。如果拿Rust/C++这样的系统级语言对比，则PonyLang的复杂度是相对较小。所以，PonyLang Capability带来的复杂度在可接受的范围。
+相比Swift、GoLang、Crystal、Nim等偏向应用开发的现代语言，PonyLang无疑显得复杂度更高。在编程层面提出的语义约束，直接带来了实现的心智负担。实际实践中，在没有完全掌握之前，开发效率是比较低的。但是，从个人的角度，除了现代静态语言的特征以外，还希望有的是：safety、coroutine、generics这些语言属性，以便更好提升应用开发效率和挖掘系统性能，PonyLang是满足这些要求的有限语言之一。如果拿C++这样的系统级语言对比，则PonyLang的复杂度是相对较小。所以，PonyLang Capability带来的复杂度在可接受的范围。
 
 关于PonyLang引入capability的讨论，为什么不采用immutable&shared lock data方案？解释了capability能够带来更好的性能。
 https://irclog.whitequark.org/ponylang/2017-06-02
@@ -35,7 +35,7 @@ https://irclog.whitequark.org/ponylang/2017-06-02
 
 ### 为什么不选择D？
 
-D也是一门优秀的系统开发语言，D周边的类库数量和成熟度比PonyLang更好，D的问题在于缺少ACTOR，SAFETY的支持也是有限的。
+D也是一门优秀的系统开发语言，D周边的类库数量和成熟度比PonyLang更好，D的问题在于缺少内置的ACTOR，SAFETY的支持也是有限的。
 
 ### 为什么不选择Rust？
 
@@ -47,3 +47,4 @@ Rust无疑也是一个好的选择，只需要增加actor的实现库即可满�
 1、设计哲学，脚本语言，面向的并非平台级应用，脚本语言理念是使用者驱动，而静态语言则倾向于运算驱动
 2、无安全性设计的脚本语言，会造成平台性代码规模膨胀后带来的隐患；
 
+脚本语言更多偏向算法和模型的搭建和使用，非平台化开发工具。
