@@ -5,7 +5,7 @@
   PonyLang为了实现语义层面的NON-BLOCKING（不同于其他语言），把耗时操作都封装成了一个个独立的actor。耗时的actor.be被调用时，会进入scheduler并行执行，scheduler会托管IO操作，并在完成时通知相应的actor（底层实现是回调，从语言层面是看到acotr被唤醒）。在此时，必须采用多actor的方式，思考如何构造程序。
 
 ### Actor调用actor？Actor in Actor？
-  假如有一个actor，被另外一个actor调用其be，则be被调用时，采用并行的方式执行be排序，无法控制be的排序
+  假如有一个actor，被另外多个actor调用其be，则be被调用时，被调用者采用并行的方式执行be排序，无法控制be的排序
   https://patterns.ponylang.org/async/access.html
 
   如果需要把某个actor的多个be操作进行顺序操作，形成原子操作，可以把多个be操作设置为在同一个actor中的be回调，
