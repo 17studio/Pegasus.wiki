@@ -26,7 +26,7 @@
 
 ### PonyLang会不会入门的门槛过高？
 
-相比Swift、GoLang、Crystal、Nim等偏向应用开发的现代语言，PonyLang无疑显得复杂度更高。在编程层面提出的语义约束，直接带来了实现的心智负担。实际实践中，在没有完全掌握之前，开发效率是比较低的。但是，从个人的角度，除了现代静态语言的特征以外，还希望有的是：safety、coroutine、generics这些语言属性，以便更好提升应用开发效率和挖掘系统性能，PonyLang是满足这些要求的有限语言之一。如果拿C++这样的系统级语言对比，则PonyLang的复杂度是相对较小。所以，PonyLang Capability带来的复杂度在可接受的范围。
+相比Swift、GoLang、Crystal、Nim等偏向应用开发的现代语言，语义上包含安全检查的PonyLang无疑显得复杂度更高。在编程层面提出的语义约束，直接带来了实现的心智负担。实际实践中，在没有完全掌握之前，开发效率是比较低的。但是，从个人的角度，除了现代静态语言的特征以外，还希望有的是：safety、coroutine、generics这些语言属性，以便更好提升应用开发效率和挖掘系统性能，PonyLang是满足这些要求的有限语言之一。如果拿C++这样的系统级语言对比，则PonyLang的复杂度是相对较小。所以，PonyLang Capability带来的复杂度在可接受的范围。
 
 关于PonyLang引入capability的讨论，为什么不采用immutable&shared lock data方案？解释了capability能够带来更好的性能。
 https://irclog.whitequark.org/ponylang/2017-06-02
