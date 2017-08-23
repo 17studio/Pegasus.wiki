@@ -11,7 +11,7 @@
 
 从PonyLang本身设计的特点而言，PonyLang其安全、ACTOR、NON-BLOCKING的设计思想，适合高效调度IO，适合高并发任务。其语义特点，在智能化控制系统领域、网络服务领域、多核并行计算领域中有着良好的适合性。
 
-### 实际使用中PonyLang存在哪些不便？
+### 实际使用中PonyLang存在哪些挑战？
 
 - 类型系统很复杂，相比Rust只用mut, let这样来区分变量的可变性，capability组合复杂度差别是很大的（Rust基于类范围，PonyLang基于Field范围，粒度会更精细，代价是复杂度会更高）
 - capability的传递subtyping不够直观和简便，如每一次传递都需要检查类型的一致性
