@@ -22,12 +22,14 @@ Welcome to the Pegasus wiki!
   * (PUB)接受行情更新信息并广播
   * (SUB)接收交易请求，含信息查询，并处理
 * DataCube:
-  * (SUB)接收行情信息并记录
-  * (REP)接收历史行情请求信息并返回
+  * (SUB)接收行情信息并记录，提供缓存服务
+  * (REP)接收历史行情访问请求信息并返回
 * Trade:
   * (SUB)接收行情信息并处理
   * (PUB)发送交易请求
-* RiskManagement:
+* Strategy:
+  * 被Trade调用的策略实现
+* Risk:
   * (SUB)接收交易请求，并监督是否合规
   * (PUB)发送交易请求，如撤单
 * WEB:
