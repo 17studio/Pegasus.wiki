@@ -34,9 +34,9 @@ https://irclog.whitequark.org/ponylang/2017-06-02
 ### PonyLang的现代编程语言特性
 
 * 限制了对内存的无序访问，多核下的内存访问也是受约束的（C/C++的根源问题，rust的改进）
-* 简约的语言特定和GC内存管理模式，降低开发复杂度，提升开发效率（这一点可能还需要结合是否有足够丰富的第三方类库来看）
-* 使用GC、Null free、race free、lock free等技术提升安全性
-* 基于actor model约束开发者使用lock free模式进行高性能开发，内置充分利用多核特性的实现机制
+* 面向对象、简约的语言特性和GC内存管理模式，降低开发复杂度，提升开发效率（Java类语言的创新，这一点可能还需要结合是否有足够丰富的第三方类库来看）
+* 使用Memory safe GC、null free、race free、lock free等技术提升安全性（golang的不足，rust的杀手锏）
+* 基于actor model、ref cap约束开发者使用lock free模式进行高性能开发，内置充分利用多核特性的实现机制
 
 ### 为什么不选择C/C++？
 
