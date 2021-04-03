@@ -31,6 +31,13 @@
 关于PonyLang引入capability的讨论，为什么不采用immutable&shared lock data方案？解释了capability能够带来更好的性能。
 https://irclog.whitequark.org/ponylang/2017-06-02
 
+### PonyLang的现代编程语言特性
+
+* 限制了对内存的无序访问（C/C++的根源问题，rust的改进）
+* 使用GC和简约的语言特定，降低开发复杂度，提升开发效率（这一点可能还需要结合是否有足够丰富的第三方类库来看）
+* 使用GC、Null free、race free、lock free等技术提升安全性
+* 约束开发者使用lock free模式进行高性能开发，内置充分利用多核特性的实现机制
+
 ### 为什么不选择C/C++？
 
 高性能库用C++发挥底层的硬件性能，是好的选择，但在应用层面，C++本身自带的历史负担，对大量的应用代码来说，是需要付出的成本。如果没有历史债，开发语言的选择可以更灵活。换一个角度思考，PonyLang和C/C++的结合，也是为应用的开发带来了更大的竞争力。
